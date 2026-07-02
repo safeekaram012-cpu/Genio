@@ -1,0 +1,8 @@
+{
+  "name": "genvolt-frontend",
+  "version": "1.0.0",
+  "description": "GenVolt Frontend - Static HTML Website",
+  "scripts": {
+    "build": "echo 'No build needed for static HTML'"
+  }
+}
